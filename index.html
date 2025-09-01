@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap 5.3.7 Starter Template</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+     #navbarSupportedContent{
+        justify-content: space-between !important ;
+     }
+     .hero-section{
+        background-image: url(wind\ pannel.jpg);
+        background-size: cover;
+        background-position: center;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        height: 80vh;
+        width: 100%;
+     }
+/* Glass card */
+.card {
+  width: 250px;
+  padding: 5px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1); /* transparent white */
+  backdrop-filter: blur(10px);          /* blur background */
+  -webkit-backdrop-filter: blur(10px);  /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 70%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+     
+     @media (max-width:991px){
+         #navbarSupportedContent{
+            padding: 40px;
+
+         }
+         #btn1{
+            width: 130px;
+            
+         }
+           #btn2{
+            width: 130px;
+            
+         }
+         #first-img{
+            height: 45px;
+         }
+     }
+     @media (max-width:800px){
+      .hero-section{
+        height: 60vh;
+
+      }
+      #row1-last{
+        height: 220px;
+        justify-content: space-evenly;
+      }
+      #middle-part{
+        height: 200px;
+        padding-top: 50px;
+      }
+     }
+     #mid-part{
+      display: flex;
+      justify-content: center;
+      text-align: center;
+      align-items: center;
+      background-color: rgb(207, 206, 206);
+      font-size: x-large;
+     }
+     
+      
+    </style>
+  </head>
+  <body>
+    <!-- nav-bar -->
+    <div class="container-fluid">
+<nav class=" navbar navbar-expand-lg navbar-light  justify-conyent-evenly" style="height: 48px;" >
+    <div class="col-md-3">
+  <a class="navbar-brand" href="#"><img src="logo.png" style="height: 35px;" id="first-img"></a>
+    </div>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+    
+  <div class=" collapse navbar-collapse " id="navbarSupportedContent">
+    <ul class=" navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Home </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">About us</a>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link" href="#">Contact</a>
+        
+      </li>
+      <li class="nav-item">
+         <a class="nav-link" href="#">Feature</a>
+      </li>
+      <li class="nav-item">
+         <a class="nav-link" href="#">Product</a>
+      </li>
+    </ul>
+    <form class=" form-inline my-2 my-lg-0">
+      <button class="btn btn-outline-success my-2 my-sm-0 bg-success text-white" type="submit" style="border-radius: 40%;" id="btn1">Sign Up</button>
+      <button class="btn btn-outline-success my-2 my-sm-0" type="submit" style="border-radius: 40%;" id="btn2">Log In</button>
+    </form>
+  </div>
+</nav>
+
+<!-- nav-container end -->
+    </div>
+    <div class="container-fluid">
+        <div class="row row-col-2 hero-section justify-content-center align-item-center">
+        <div class="col-md-4 text-white mt-3 p-2 ">
+          <h6>#1Energy provided to the world</h6><br>
+          <h1>New Energy for the Future</h1>
+        </div>
+        <div class="col-md-4 text-white mt-3 p-2">
+          <div class="card " style="width: 12rem; ">
+            <div class="d-flex justify-content-between">
+  <img src="pannel.jpg" class="card-img-top" >
+  <i class="fa-solid fa-ellipsis"></i>
+            </div>
+  <div class="card-body">
+    <p class="card-text text-align-bottom">Discover our recent Project.</p>
+  </div>
+  
+</div>
+        </div>
+
+<div class="col-md-12 d-flex ">
+    <p class="text-white  p-2">Get in touch<i class="fa-solid fa-down-left-and-up-right-to-center "></i></p>
+    <p class="text-white  p-2">Our services<i class="fa-solid fa-down-left-and-up-right-to-center "></i></p>
+  </div>
+<div class="col-md-6 col-sm-12 d-flex ms-auto" style="background-color: white; border-top-left-radius: 20px; border-top-right-radius: 20px;" id="row1-last">
+    <div>
+      <h2>6Mill</h2>
+      <p>the company's net income</p>
+    </div>
+    <div>
+      <h2>315</h2>
+      <p>Project's completed worldwide</p>
+    </div>
+    <div>
+      <h2>120K</h2>
+      <p>the company's net income</p>
+    </div>
+</div>
+
+
+
+
+
+        <!-- row end -->
+        </div>
+
+        <div class="row row-col-2 mt-5 pt-3 justify-content-evenly" >
+          <div class="col-md-4" id="middle-part">
+            <h2>Focusing on quality,<span style="color: rgba(59, 59, 59, 0.699);">we maintain customer trust.</span></h2>
+          </div>
+          <div class="col-md-4">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia corporis at officiis asperiores! Cumque quas, maiores sunt optio voluptatibus assad! Distinctio, nihil!</p>
+          </div>
+          <div class="col-md-12 d-flex mt-5 p-3 justify-content-center ">
+            <div class="text-success " id="mid-part" style="height: 170px; width: 170px; border-radius: 50%;">
+              <span>
+              <i class="fa-solid fa-business-time"></i>
+              Trend
+              </span>
+            </div>
+            <div class="text-black " id="mid-part" style="height: 170px; width: 170px; border-radius: 50%;">
+              <span>
+              <i class="fa-solid fa-business-time"></i>
+              Trend
+              </span>
+            </div>
+             <div class="text-black " id="mid-part" style="height: 170px; width: 170px; border-radius: 50%;">
+              <span>
+              <i class="fa-solid fa-business-time"></i>
+              Trend
+              </span>
+            </div>
+             <div class="text-black " id="mid-part" style="height: 170px; width: 170px; border-radius: 50%;">
+              <span>
+              <i class="fa-solid fa-business-time"></i>
+              Trend
+              </span>
+            </div>
+             <div class="text-black " id="mid-part" style="height: 170px; width: 170px; border-radius: 50%;">
+              <span>
+              <i class="fa-solid fa-business-time"></i>
+              Trend
+              </span>
+            </div>
+            
+            
+          </div>
+        </div>
+        <!-- container end -->
+    </div>
+    <div class="container-fluid" style="background-color: rgb(207, 206, 206);;">
+<div class="row justify-content-center text-align-center">
+  <div class="col-md-6  mt-3 p-3">
+    <h2>We offer best quality ,<span style="color: rgba(59, 59, 59, 0.699);">we maintain customer trust.</span></h2>
+  </div>
+</div>
+<div class="row row-col-3 justify-content-center mt-3 pt-3">
+
+    <div class="col-md-4 card text-black bg-white" style="width: 15rem; box-shadow: none;">
+  <i class="fa-solid fa-user-shield text-success p-3" style="font-size: large;"></i>
+  <div class="card-body">
+    <h5 class="card-title">Layered security</h5>
+    <p class="card-text">Some quick example text to build on the card t card's content.</p>
+  
+  </div>
+</div>
+    
+
+<div class="col-md-4 card text-black bg-white" style="width: 15rem; box-shadow: none;">
+  <i class="fa-solid fa-user-shield text-success p-3" style="font-size: large;"></i>
+  <div class="card-body">
+    <h5 class="card-title">Layered security</h5>
+    <p class="card-text">Some quick example text to build on the card t card's content.</p>
+  
+  </div>
+</div>
+      
+    
+      
+<div class="col-md-4 card text-black bg-white " style="width: 15rem; box-shadow: none;">
+  <i class="fa-solid fa-user-shield text-success p-3" style="font-size: large;"></i>
+  <div class="card-body">
+    <h5 class="card-title">Layered security</h5>
+    <p class="card-text">Some quick example text to build on the card t card's content.</p>
+  
+  </div>
+</div>
+</div>
+    
+      <div class="row justify-content-center mb-4 pb-4">
+<div class="col-md-4 card text-black bg-white" style="width: 15rem; box-shadow: none;">
+  <i class="fa-solid fa-user-shield text-success p-3" style="font-size: large;"></i>
+  <div class="card-body">
+    <h5 class="card-title">Layered security</h5>
+    <p class="card-text">Some quick example text to build on the card t card's content.</p>
+  
+  </div>
+</div>
+      
+      
+    
+<div class="col-md-4 card text-black bg-white" style="width: 15rem;box-shadow: none;">
+  <i class="fa-solid fa-user-shield text-success p-3" style="font-size: large;"></i>
+  <div class="card-body">
+    <h5 class="card-title">Layered security</h5>
+    <p class="card-text">Some quick example text to build on the card t card's content.</p>
+  
+  </div>
+</div>
+      
+      
+      
+<div class="col-md-4 card text-black bg-white" style="width: 15rem;box-shadow: none;">
+  <i class="fa-solid fa-user-shield text-success p-3" style="font-size: large;"></i>
+  <div class="card-body">
+    <h5 class="card-title">Layered security</h5>
+    <p class="card-text">Some quick example text to build on the card t card's content.</p>
+  
+  </div>
+</div>
+</div>
+
+
+<!-- container end -->
+    </div>
+
+<div class="container-fluid">
+  <div class="row row-col-2 justify-content-center">
+    <div class="col-md-5 ">
+          <h2 class="mt-4 p-4">Trusted service  ,<span style="color: rgba(59, 59, 59, 0.699);"> for your various needs.</span></h2>
+          <button type="button" class="btn btn-success mb-4 p-2 text-align-center" style="border-radius: 40%; width: 120px; margin-left: 20px;" id="btn1">Success</button>
+
+
+
+        <div class="row row-col-2">
+          <div class="col-6 p-2 m-2" style="border: 2px solid rgb(207,206,206); height: 140px; width:200px; border-radius: 10%;">
+            <i class="bi bi-1-square" style="font-size: x-large;"></i>
+            <h4>Solar plates for home</h4>
+            <a href="">View details</a>
+          </div>
+          <div class="col-6 p-2 m-2" style="border: 2px solid rgb(207,206,206); height: 140px; width:200px; border-radius: 10%;">
+            <i class="bi bi-1-square" style="font-size: x-large;"></i>
+            <h4>Solar plates for industry</h4>
+            <a href="">View details</a>
+          </div>
+          <div class="col-6 p-2 m-2" style="border: 2px solid rgb(207,206,206); height: 140px; width:200px; border-radius: 10%;">
+            <i class="bi bi-1-square" style="font-size: x-large;"></i>
+            <h4>Solar plates for charges</h4>
+            <a href="">View details</a>
+          </div>
+          <div class="col-6 p-2 m-2" style="border: 2px solid rgb(207,206,206); height: 140px; width:200px; border-radius: 10%;">
+            <i class="bi bi-1-square" style="font-size: x-large;"></i>
+            <h4>Solar plates for generator</h4>
+            <a href="">View details</a>
+          </div>
+        </div>
+        
+
+
+
+    </div>
+    <div class="col-md-5 text-align-center">
+      <img src="solar pannel.jpg" alt="" class="img-fluid" style="border-radius: 10px; height: 500px;">
+    </div>
+
+    <div class="col-md-6 justify-content-between">
+          <h2 class="m-4 p-4">See how we solve problems ,<span style="color: rgba(59, 59, 59, 0.699);"> right on target.</span></h2>
+
+    </div>
+
+    
+  </div>
+
+
+
+  <div class="row justify-content-center mt-4 pt-4 " >
+    <div class="col-md-5 p-3" style="background-color: rgb(207,206,206);border-radius: 7%;  border-top-right-radius: 0; border-bottom-right-radius: 0;">
+      <h4>Medtronic</h4>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam dolorem dolore aperiam veritatis architecto magni eos, magnam, explicabo natus, vero amet cum harum asperiores fugiat accusamus eius beatae. Omnis, odio!</p>
+      <button type="button" class="btn btn-success mb-4 p-2 text-align-center" style="border-radius: 30%; width: 120px; margin-left: 20px;" id="btn1">Success</button>
+
+    </div>
+    <div class="col-md-3 " style="background-color: rgb(207,206,206); border-radius: 7%; border-top-left-radius: 0; border-bottom-left-radius: 0;  ">
+      <img src="pannel on parking.jpeg" alt="" class="img-fluid " style="border-radius: 7%; height: 320px;">
+    </div>
+  </div>
+  <div class="col-md-12 d-flex justify-content-center text-align-center mb-3 p-3">
+    <div class="justify-content-center p-2">
+    <div class="progress " style="width:120px ; height: 5px;">
+  <div class="progress-bar bg-success" role="progressbar" style="width: 30%; " aria-valuenow="15" aria-valuemin="0" aria-valuemax="15" id="myprogress"></div>
+ 
+</div>
+ <p>Elextric charge station</p>
+    </div>
+    <div class="p-2">
+    <div class="progress" style="width:120px ; height: 5px;">
+  <div class="progress-bar bg-success" role="progressbar" style="width: 15%;" aria-valuenow="15" aria-valuemin="0" aria-valuemax="15"></div>
+ 
+</div>
+ <p>Elextric charge station</p>
+    </div>
+    <div class="p-2">
+    <div class="progress" style="width:120px ; height: 5px;">
+  <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="15" aria-valuemin="0" aria-valuemax="15"></div>
+ 
+</div>
+ <p>Elextric charge station</p>
+    </div>
+
+
+
+  </div>
+
+
+
+
+ <!-- comtainer end -->
+</div>
+
+
+<div class="container-fluid bg-black text-white">
+
+<div class="row row-col-2 justify-content-center align-item-center m-3 p-3">
+  <div class="col-md-5 m-3 ">
+  <h2 class="m-3 p-2">It's time to support zero pollution ,<span style="color: rgba(59, 59, 59, 0.699);"> with renewable resources.</span></h2>
+    <i class="fa-solid fa-check bg-success p-1"></i> <span class="p-1">Experienced for more than 10 years.</span>
+    <i class="fa-solid fa-check bg-success p-1"></i> <span class="p-1">Support for technology.</span>
+  </div>
+  <div class="col-md-4 m-3 p-3"> 
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Debitis, distinctio amet? Voluptatibus fugit neque, porro voluptate quis ad perferendis cupiditate maiores, eum odio magnam minima distinctio aliquid doloremque blanditiis dignissimos!</p>
+    <button type="button" class="btn bg-white text-black" style="border-radius: 28%;">Get in touch <i class="bi bi-arrow-up-right-square-fill bg-white text-black p-1"></i></button>
+  </div>
+  <hr>
+  <div class="col-md-9 d-flex justify-content-between m-3 p-3">
+   <p> <i class="bi bi-c-circle"></i><span>2025 Xurya All rights reserved</span></p>
+   <div>
+    <a href="" class="text-white">privacy polict</a>
+    <a href="" class="text-white">Terms of services</a>
+   </div>
+  </div>
+</div>
+</div>
+ 
+
+    
+
+
+
+
+
+  
+
+
+
+   
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+  </body>
+</html>
